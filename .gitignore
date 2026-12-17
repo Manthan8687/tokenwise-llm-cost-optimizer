@@ -1,0 +1,44 @@
+
+# Dependencies
+node_modules/
+
+# Next.js build files
+.next/
+out/
+build/
+dist/
+
+# Private environment variables
+.env
+.env.*
+!.env.example
+
+# Vercel configuration
+.vercel/
+
+# Test coverage
+coverage/
+
+# TypeScript generated files
+*.tsbuildinfo
+next-env.d.ts
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+
+# Private certificates and keys
+*.pem
+*.key
+
+# IDE configuration
+.vscode/
+.idea/
